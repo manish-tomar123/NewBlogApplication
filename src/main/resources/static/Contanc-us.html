@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-us</title>
+    <link rel="stylesheet" href="Contact-us.css">
+</head>
+<body>
+
+    <nav>
+      <h1>Contact : </h1>
+
+      <ul> 
+        <li><a href="./home.html">Home</a></li>
+        <li>
+            <select id="selectCates">
+                <option class="cates">Categories</option>
+            </select>
+        </li>
+        <li><a href="./Blog.html">Blog</a></li>
+        <li><a href="./Contanc-us.html">Contact-us</a></li>
+        <li><a href="./Log-Sign.html">Log-Sign</a></li>
+        <li><a href="./About-us.html">About us</a></li>
+      </ul>
+
+    </nav>
+
+    
+    <div class="contact-container">
+        <form action="https://api.web3forms.com/submit"  method="POST" class ="contact-left">
+            <div class="contact-left-title">
+                <h2>Contact</h2>
+                <hr>
+            </div>
+            <input type="hidden" name="access_key" value="d8fccca3-7250-4fce-a025-a650c243cce2">
+            <input type="text" name="name" placeholder="Your name" class="contact-input" required>
+            <input type="email" name="email" placeholder="Your email" class="contact-input" required>
+            <textarea name="massege" placeholder="Your massege" class="contact-input" required></textarea>
+            <button type="submit">submit</button>
+        </form>
+        <div class="contact-right">
+            <img src="https://wallpapers.com/images/hd/glowing-contact-us-logo-qx58564q7a51etk6.jpg" alt="--">
+        </div>
+    </div>
+</body>
+<script src="./Category.js"></script>
+</html>

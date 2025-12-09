@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .75rem 1.2rem;
+    background-color: #171616;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    column-gap: 10px;
+    
+}
+
+nav ul li {
+    color: #e0e0e0;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+nav ul li:hover,
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+select{ 
+    color: #e0e0e0;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;   
+    background-color: #171616;
+    border-style: none;
+}
+
+main {
+    flex: 1;
+    padding: 2rem;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/*blog content*/
+
+#content{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2.5rem;
+}
+
+.blogCard{
+    border-color: #c4f3e1;
+    border-style: solid;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.blogCard img{
+    width: 50%;
+    height: auto;
+    border-color: rgb(219, 141, 38);
+    border-bottom-style: dashed;
+    border-radius: 40px;
+    object-fit: cover;
+}
+.blogCard h2{
+    padding-top: 10px;
+    color: aqua;
+}
+.blogCard p{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.commentBtn{
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #171616;
+    color: #c4f3e1;
+    cursor: pointer;
+}
+.blogCard button:hover{
+    color: aqua;
+    border-color: aqua;
+}

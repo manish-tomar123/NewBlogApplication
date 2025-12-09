@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+    <link rel="stylesheet" href="./Category.css">
+</head>
+<body>
+    
+    
+    <nav>
+        <h2>Category : </h2>
+        <ul>
+            <li><a href="./home.html">Home</a></li>
+             <li>
+            <select id="selectCates">
+                <option class="cates">Categories</option>
+            </select>
+            </li>
+            <li><a href="./Blog.html">Blog</a></li>
+            <li><a href="./Contanc-us.html">Contact us</a></li>
+            <li><a href="./Log-Sign.html">Log-Sign</a></li>
+            <li><a href="./About-us.html">About us</a></li>
+        </ul>
+    </nav>
+    
+    
+    <div class="blogCategory">
+        <h3 id="categoryId"></h3>
+        <h2 id="categoryTitle"></h2>
+        <p id="categoryDes"></p>
+    </div>
+    <br>
+    <hr style="color: black; padding: 1px;">
+    
+    <div id="postContainer" class="postContainer">
+        <!-- Category-wise posts will come here -->
+    </div>
+    
+</body>
+
+<script>
+    // Load category info from localStorage
+    window.addEventListener("DOMContentLoaded", () => {
+      const id = localStorage.getItem("categoryId");
+      const title = localStorage.getItem("categoryTitle");
+      const desc = localStorage.getItem("categoryDescription");
+
+      document.getElementById("categoryId").innerText = `ID : ${id}`;
+      document.getElementById("categoryTitle").innerText = `Title : ${title}`;
+      document.getElementById("categoryDes").innerText = `Description : ${desc}`;
+    });
+    </script>
+    <script src="./Category.js"></script>
+</html>

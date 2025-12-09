@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Signup</title>
+    <link rel="stylesheet" href="Log-Sign.css">
+</head>
+<body>
+<div class="parentDiv">
+<nav>
+      <h1>Login and Sign up :</h1>
+      <ul> 
+        <li><a href="./home.html">Home</a></li>
+        <li>
+          <select id="selectCates">
+            <option class="cates">Categories</option>
+          </select>
+        </li>
+        <li><a href="./Blog.html">Blog</a></li>
+        <li><a href="./Contanc-us.html">Contect-us</a></li>
+        <li><a href="./Log-Sign.html">Log-Sign</a></li>
+        <li><a href="./About-us.html">About us</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+        <div class="form-box" id="signupBox">
+            <h2>Sign Up</h2>
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Password">
+            <input type="text" id="gender" placeholder="Gender (Male/Female)">
+            <input type="number" id="age" placeholder="Age">
+            <button onclick="signUp()">Sign Up</button>
+
+            <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+        </div>
+
+        <div class="form-box hidden" id="loginBox">
+            <h2>Login</h2>
+            <input type="email" id="loginEmail" placeholder="Email">
+            <input type="password" id="loginPassword" placeholder="Password">
+            <button onclick="login()">Login</button>
+
+            <p>Don't have an account? <span onclick="showSignup()">Sign Up</span></p>
+        </div>
+    </div>
+</div>
+
+<script src="./Log-Sign.js"></script>
+<script src="./Category.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+    padding: 0px;
+}
+
+.navbar button {
+    background: #ff9800;
+    border: none;
+    padding: 10px 20px;
+    margin-right: 10px;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.navbar button:hover {
+    background: #ffa726;
+}
+
+.panel {
+    margin-top: 30px;
+    padding: 20px;
+    background: #222;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    margin-top: 15px;
+}
+
+.post-box {
+    background: #333;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+
+.myNav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #222;
+}
+
+a{
+  color: inherit;
+  text-decoration: none;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+nav ul li{
+    color: #e0e0e0;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+nav ul li:hover,
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-radius: 10px;
+}
+
+/* create form*/
+#createForm input{
+  background-color: #111;
+  color: white;
+}
+#createForm textarea{
+  background-color: #111;
+  color: white;
+}
+#createForm button{
+  border-radius: 20px;
+  border-color: aquamarine;
+  padding: 6px;
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+  transition:all 0.3s ease ;
+}
+#createForm button :hover{
+  border-color: aqua;
+}
+
+/*update form*/
+#updateForm input{
+  background-color: #111;
+  color: white;
+}
+#updateForm textarea{
+  background-color: #111;
+  color: white;
+}
+#updateForm button{
+  padding: 6px;
+  border-radius: 20px;
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-color: aquamarine;
+}
+#updateForm button :hover{
+  background-color: aqua;
+}
+
+.post-box button{
+  padding: 2px;
+  padding-left: 16px;
+  padding-right: 16px;
+  margin-top: 0;
+  background-color: #111;
+  border-radius: 20px;
+  color: #e0e0e0;
+  font-size: medium;
+  border-color: aquamarine;
+  transition: all 0.3s ease;
+}
+.post-box button:hover{
+  border-color: green;
+}
+.post-box h2{
+  color: burlywood;
+}
+.post-box h3{
+  color: burlywood;
+}
+
+/*delete post*/

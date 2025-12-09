@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <nav class="myNav">
+        <h2>Admin panel : </h2>
+
+        <ul>
+            <li><a href="../home.html">Home</a></li>
+            <li><a href="./Admin.html">Post/Admin</a></li>
+            <li><a href="./AdminCategory.html">Category/Admin</a></li>
+            <li><a href="./Comments.html">Comments/Admin</a></li>
+        </ul>
+    </nav>
+
+    <h2>From this page you can create, update and delete posts.
+        <br><h3>Through given below buttons.</h3>
+    </h2>
+
+    <div class="navbar">
+        <button onclick="showCreateForm()">Create Post</button>
+        <button onclick="showUpdatePanel()">Update Post</button>
+        <button onclick="showDeletePanel()">Delete Post</button>
+    </div>
+
+    <div id="panelContainer" class="panel"></div>
+
+    
+</body>
+<script src="admin.js"></script>
+</html>

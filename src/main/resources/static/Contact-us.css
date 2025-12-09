@@ -1,0 +1,260 @@
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'outfit';
+    background-color: linear-gradient(#ffdad5, #fff7f9 );
+}
+
+.contact-container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.contact-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+
+.contact-left-title h2{
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 5px;
+    color: #a3a3a3;
+}
+
+.contact-left-title hr{
+    border: none;
+    width: 120px;
+    height: 5px;
+    background-color: #a3a3a3;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.contact-input{
+    width:400px;
+    height: 50px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+    padding-left:25px;
+    color: #666;
+    border-radius: 50px;
+    background-color: aliceblue;
+}
+
+.contact-left textarea{
+    height: 100px;
+    padding-top: 15px;
+    padding-left: 15px;
+    border-radius: 30px;
+}
+
+.contact-input:focus{
+    border: 2px solid #666;
+}
+
+.contact-left button{
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background-color: aquamarine;
+    color: black;
+}
+
+.contact-right{
+    width: 500px;
+}
+
+@media (max-width:800px) {
+    .contact-input{
+        width: 80vw;
+    }
+    .contact-right{
+        display: none;
+    }
+}*/
+
+/* ------------------ RESET ------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ------------------ BODY ------------------ */
+body {
+    background: #0c0c0c;
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* ------------------ NAVBAR ------------------ */
+nav {
+    width: 100%;
+    background: rgba(20, 20, 20, 0.85);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h1 {
+    font-size: 26px;
+    color: #00eaff;
+    font-weight: 600;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+nav ul li {
+    color: #ddd;
+    font-size: 16px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ddd;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00eaff;
+}
+
+/* Dropdown */
+#selectCates {
+    padding: 6px 8px;
+    background: #111;
+    color: #00eaff;
+    border: 1px solid #00eaff;
+    border-radius: 8px;
+    outline: none;
+}
+
+/* ------------------ CONTACT SECTION ------------------ */
+.contact-container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    display: flex;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+}
+
+/* LEFT FORM */
+.contact-left {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-left-title h2 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #00eaff;
+}
+
+.contact-left-title hr {
+    width: 70px;
+    height: 3px;
+    background: #00eaff;
+    border: none;
+    margin: 8px 0 20px;
+}
+
+/* Input fields */
+.contact-input {
+    width: 100%;
+    margin: 12px 0;
+    padding: 14px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 2px solid rgba(0, 255, 255, 0.2);
+    background: rgba(0, 0, 0, 0.35);
+    color: #fff;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-input:focus {
+    border-color: #00eaff;
+    box-shadow: 0 0 10px #00eaff;
+}
+
+/* Submit button */
+button {
+    margin-top: 15px;
+    background: #00eaff;
+    color: #000;
+    padding: 14px;
+    width: 150px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0096ac;
+    transform: scale(1.06);
+}
+
+/* ------------------ RIGHT IMAGE ------------------ */
+.contact-right {
+    width: 50%;
+    height: 100%;
+}
+
+.contact-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media (max-width: 900px) {
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-left,
+    .contact-right {
+        width: 100%;
+    }
+
+    .contact-right img {
+        height: 280px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}

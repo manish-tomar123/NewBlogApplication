@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments</title>
+    <link rel="stylesheet" href="./Comments.css">
+</head>
+<body>
+    
+    <nav>
+        <h2>Admin Panel :</h2>
+        <ul>
+            <li><a href="../home.html">Home</a></li>
+            <li><a href="./Admin.html">Post/Admin</a></li>
+            <li><a href="./AdminCategory.html">Category/Admin</a></li>
+            <li><a href="./Comments.html">Comments/Admin</a></li>
+        </ul>
+    </nav>
+<br>
+    <h2>
+        you can comments on any post from here.
+    </h2>
+    <br>
+
+    
+    <div class="commentsNav">
+        <button onclick="showCreateForm()">Create Comments</button>
+        <button onclick="showDeletePanel()">Delete Comment</button>
+    </div>
+
+    <div id="commentsContainer" class="commentsClass">
+
+    </div>
+
+      
+</body>
+<script src="./Comments.js"></script>
+</html>
